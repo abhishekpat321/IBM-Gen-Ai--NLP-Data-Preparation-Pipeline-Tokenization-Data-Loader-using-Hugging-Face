@@ -1,0 +1,49 @@
+Congratulations on completing this course! We hope you enjoyed it.
+
+ In this course, you learned about the significance of generative AI in various domains. You compared different generative AI models, learned to apply them to natural language processing (NLP) tasks, and understood various libraries and tools. 
+
+You also used Hugging Face libraries in a Jupyter environment, implemented tokenization, and created NLP data loaders for training generative AI models.
+
+This concludes the Generative AI and LLMs: Architecture and Data Preparation course, but it is certainly not the end of the journey for learning about AI.
+
+Next Steps
+
+This course is part of the 
+Generative AI Engineering with LLMs Specialization
+, which provides learners with comprehensive knowledge and practical skills to leverage the power of generative AI. Learners gain an understanding of concepts, models, and tools and learn how to apply them effectively to enhance their work and output. This specialization helps learners enhance their professional prospects and equips them with sought-after skills for career opportunities in different sectors.
+
+To advance your learning in this course, you can explore the following links:
+
+https://pytorch.org/
+
+https://www.ibm.com/topics/natural-language-processing
+
+As the next step, you are encouraged to explore other courses in this specialization. The specialization includes the following courses:
+
+Course 1: Generative AI and LLMs: Architecture and Data Preparation
+
+Course 2: AI Models for NLP and Language Understanding
+
+Course 3: Generative AI Language Modeling with Transformers
+
+Course 4:  Generative AI Engineering and Fine-Tuning Transf
+ormers
+
+Course 5:  Generative AI Advance Fine-Tuning for LLMs
+
+Course 6 :  Fundamentals of AI Agents Using RAG and LangChain
+
+ 
+Course 7:  Project: Generative AI Applications with RAG and LangChain  
+
+To learn more and develop your AI expertise, we encourage you to explore other courses, such as:
+
+Introduction to Artificial Intelligence (AI)
+ or 
+
+Building AI-Powered Chatbots without Programming
+
+We would love to hear from you. Your feedback and ratings will help us improve this course. 
+
+Good luck!
+
